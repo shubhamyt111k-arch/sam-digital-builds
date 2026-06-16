@@ -163,7 +163,7 @@ export function Hero() {
             variants={textItem}
             className="inline-block text-pulse text-[11px] font-semibold tracking-[0.1em] uppercase font-mono mb-6"
           >
-            Custom Software · AI Automation
+            Gyms · Clinics · Dentists · Local Businesses
           </motion.span>
 
           {/* Display headline */}
@@ -171,10 +171,9 @@ export function Hero() {
             variants={textItem}
             className="font-display font-bold text-text-primary leading-[1.05] tracking-[-0.03em] text-[clamp(2.4rem,5.5vw,4.5rem)] mb-6"
           >
-            Your business runs<br className="hidden sm:block" /> on people.
-            <br />
+            We build the software<br className="hidden sm:block" />
             <span className="text-text-secondary">
-              Let the software<br className="hidden sm:block" /> catch up.
+              your business actually needs.
             </span>
           </motion.h1>
 
@@ -183,9 +182,9 @@ export function Hero() {
             variants={textItem}
             className="text-text-secondary text-[clamp(1rem,1.5vw,1.125rem)] leading-[1.65] max-w-[560px] mb-10"
           >
-            We build custom web applications and AI systems for gyms, clinics,
-            and local businesses — so your team spends less time on admin and
-            more time with clients.
+            Custom web applications and smart automation for gyms, clinics,
+            dentists, and local service businesses — designed around how you
+            work, not a vendor&rsquo;s template.
           </motion.p>
 
           {/* CTA buttons */}
@@ -197,14 +196,27 @@ export function Hero() {
               href="#contact"
               className="bg-pulse hover:bg-pulse-dark text-void text-sm font-semibold px-6 py-3.5 rounded-default transition-colors duration-150 whitespace-nowrap"
             >
-              Book a Free Consultation
+              Book a Free Discovery Call
             </a>
             <a
-              href="#work"
+              href="#process"
               className="border border-stroke hover:border-stroke-bright hover:bg-surface-2 text-text-primary text-sm font-medium px-6 py-3.5 rounded-default transition-all duration-150 whitespace-nowrap"
             >
-              See Our Work
+              See How We Work
             </a>
+          </motion.div>
+
+          {/* Trust signals */}
+          <motion.div
+            variants={textItem}
+            className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-6"
+          >
+            {['Free 45-min call', 'No pitch deck', 'Live in 4 weeks'].map((item) => (
+              <span key={item} className="flex items-center gap-1.5 text-xs text-text-tertiary">
+                <span className="w-1 h-1 rounded-full bg-pulse/60 shrink-0" />
+                {item}
+              </span>
+            ))}
           </motion.div>
         </motion.div>
 

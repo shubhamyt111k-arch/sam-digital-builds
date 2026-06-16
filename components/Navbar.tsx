@@ -5,9 +5,9 @@ import { motion, AnimatePresence } from 'framer-motion'
 import Link from 'next/link'
 
 const NAV_LINKS = [
-  { label: 'Work',     href: '#work'     },
   { label: 'Services', href: '#services' },
-  { label: 'About',    href: '#about'    },
+  { label: 'Process',  href: '#process'  },
+  { label: 'Contact',  href: '#contact'  },
 ]
 
 export function Navbar() {

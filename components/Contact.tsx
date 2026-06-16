@@ -90,11 +90,12 @@ export function Contact() {
             Get In Touch
           </span>
           <h2 className="font-display font-bold text-text-primary text-[clamp(1.75rem,3.5vw,2.5rem)] leading-[1.15] tracking-[-0.02em] mb-5">
-            One conversation to find out<br className="hidden sm:block" /> what's possible
+            Let&rsquo;s find out if<br className="hidden sm:block" /> we&rsquo;re the right fit.
           </h2>
           <p className="text-text-secondary text-sm leading-[1.65] max-w-md mx-auto">
-            Free 45-minute consultation. No pitch deck. No proposal until we
-            understand the problem. If we can't help, we'll say so.
+            Free 45-minute discovery call. No pitch deck. No proposal until we
+            understand your business. If we&rsquo;re not the right fit, we&rsquo;ll tell you
+            on the call.
           </p>
         </motion.div>
 
@@ -144,7 +145,7 @@ export function Contact() {
           viewport={{ once: true }}
           transition={{ duration: 0.5, ease: EASE, delay: 0.3 }}
         >
-          We take on a small number of projects at a time. If we're at capacity, we'll let you know upfront.
+          We take on 2–3 new projects per month. If we&rsquo;re at capacity, we&rsquo;ll let you know on the first call.
         </motion.p>
 
       </div>
